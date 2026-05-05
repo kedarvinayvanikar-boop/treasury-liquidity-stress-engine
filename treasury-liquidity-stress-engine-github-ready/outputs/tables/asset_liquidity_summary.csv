@@ -1,0 +1,10 @@
+liquidity_class,encumbered_flag,eligible_for_repo,asset_count,total_market_value,avg_base_haircut_pct,haircut_adjusted_value
+cash,0,0,3,77000000.0,0.0,77000000.0
+illiquid,0,0,4,181000000.0,0.4625,103525000.0
+level_1,0,1,4,117500000.0,0.0225,114930000.0
+level_1,1,1,1,16000000.0,0.01,15840000.0
+level_2a,0,1,3,50300000.0,0.0633,47102000.0
+level_2a,1,1,1,11500000.0,0.07,10695000.0
+level_2b,0,0,1,9200000.0,0.2,7360000.0
+level_2b,0,1,2,31700000.0,0.12,27896000.0
+level_2b,1,1,1,15800000.0,0.12,13904000.0

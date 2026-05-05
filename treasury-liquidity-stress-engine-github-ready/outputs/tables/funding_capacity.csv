@@ -1,0 +1,4 @@
+funding_type,secured_flag,source_count,total_capacity,weighted_avg_rate_pct
+contingent_credit_line,0,1,60000000.0,0.068
+repo_secured,1,1,95000000.0,0.041
+wholesale_unsecured,0,2,125000000.0,0.0543
